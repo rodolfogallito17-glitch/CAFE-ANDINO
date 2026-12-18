@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contacta con Café Andino para consultas, cotizaciones, muestras y visitas.">
+  <title>Contacto | Café Andino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark navbar-cafe sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="./index.html">
+      <span class="brand-mark">CA</span><span>Café <strong>Andino</strong></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuCafe" aria-controls="menuCafe" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuCafe">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="./procesos.html">Procesos</a></li>
+        <li class="nav-item"><a class="nav-link" href="./productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="./contacto.html">Contacto</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-gold btn-sm px-3" href="#formulario">Contáctanos</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section class="page-hero contact-hero">
+    <div class="container">
+      <span class="eyebrow">ESTAMOS PARA ATENDERTE</span>
+      <h1>Hablemos de<br><em>un buen café.</em></h1>
+      <p>Cuéntanos qué necesitas. Estamos aquí para resolver tus consultas, preparar una cotización o coordinar una visita.</p>
+      <a href="#formulario" class="btn btn-gold btn-lg mt-2">Enviar un mensaje</a>
+    </div>
+  </section>
+
+  <section class="contact-info-strip">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <article class="contact-info-card h-100">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <div><h2>Correo</h2><a href="mailto:hola@cafeandino.pe">hola@cafeandino.pe</a><p>Escríbenos tus consultas.</p></div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="contact-info-card h-100">
+            <span class="contact-icon" aria-hidden="true">☎</span>
+            <div><h2>Teléfono</h2><a href="tel:+51999999999">+51 999 999 999</a><p>Conversemos sobre tu pedido.</p></div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="contact-info-card h-100">
+            <span class="contact-icon" aria-hidden="true">⌖</span>
+            <div><h2>Ubicación</h2><span class="contact-value">Lima, Perú</span><p>Referencia general del proyecto.</p></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" id="formulario">
+    <div class="container">
+      <div class="section-heading text-center">
+        <span class="eyebrow brown">ESCRÍBENOS</span>
+        <h2>¿En qué podemos ayudarte?</h2>
+        <p>Completa el formulario y prepara tu mensaje para nuestro equipo.</p>
+      </div>
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-7">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre completo *</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                <div class="invalid-feedback">Ingresa tu nombre.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="correo" class="form-label">Correo electrónico *</label>
+                <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@correo.com" required>
+                <div class="invalid-feedback">Ingresa un correo válido.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="telefono" class="form-label">Teléfono</label>
+                <input type="tel" class="form-control" id="telefono" name="telefono" placeholder="Tu número de contacto">
+              </div>
+              <div class="col-md-6">
+                <label for="motivo" class="form-label">Motivo de contacto *</label>
+                <select class="form-select" id="motivo" name="motivo" required>
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option value="Consulta general">Consulta general</option>
+                  <option value="Cotización de productos">Cotización de productos</option>
+                  <option value="Solicitud de muestras">Solicitud de muestras</option>
+                  <option value="Agendar una visita">Agendar una visita</option>
+                </select>
+                <div class="invalid-feedback">Selecciona el motivo de tu mensaje.</div>
+              </div>
+              <div class="col-12">
+                <label for="mensaje" class="form-label">Tu mensaje *</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos un poco más..." required></textarea>
+                <div class="invalid-feedback">Escribe tu mensaje.</div>
+              </div>
+              <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                <button type="submit" class="btn btn-gold btn-lg">Preparar mensaje</button>
+                <span class="form-note">Los campos con * son obligatorios.</span>
+              </div>
+              <div class="col-12"><p id="formStatus" class="form-status mb-0" role="status" aria-live="polite"></p></div>
+            </div>
+          </form>
+          <p class="form-disclaimer mt-3">Al enviar, se abrirá tu aplicación de correo con el mensaje preparado. Recuerda presionar “Enviar” desde tu correo para completar el envío.</p>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="contact-side-card mb-4">
+            <span class="eyebrow brown">ENCUÉNTRANOS</span>
+            <h2>Estamos en Lima</h2>
+            <p>El mapa muestra una ubicación referencial de Lima, Perú. La dirección exacta de atención no está especificada en este proyecto.</p>
+            <div class="map-frame">
+              <iframe title="Mapa referencial de Lima, Perú" src="https://maps.google.com/maps?q=Lima%2C%20Per%C3%BA&t=&z=12&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+          <div class="contact-side-card hours-card">
+            <span class="eyebrow brown">HORARIO DE ATENCIÓN</span>
+            <h2>¿Cuándo puedes escribirnos?</h2>
+            <div class="table-responsive">
+              <table class="table table-cafe align-middle mb-0">
+                <thead><tr><th scope="col">Días</th><th scope="col">Horario</th></tr></thead>
+                <tbody><tr><td>Lunes a viernes</td><td>9:00 a. m. – 6:00 p. m.</td></tr></tbody>
+              </table>
+            </div>
+            <p class="hours-note mb-0">Horario indicado en la información del proyecto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container d-md-flex align-items-center justify-content-between gap-4">
+      <div><span class="eyebrow">CAFÉ ANDINO</span><h2>Tu próxima taza empieza aquí.</h2><p class="mb-md-0">Estamos listos para conversar contigo.</p></div>
+      <a href="mailto:hola@cafeandino.pe" class="btn btn-gold btn-lg mt-3 mt-md-0">Escribir por correo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer-cafe" id="pie">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <a class="navbar-brand d-inline-flex align-items-center gap-2 mb-3" href="./index.html"><span class="brand-mark">CA</span><span>Café <strong>Andino</strong></span></a>
+        <p class="footer-text">Café peruano seleccionado con dedicación, desde el origen hasta tu taza.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h2 class="footer-title">Explora</h2>
+        <a href="./index.html">Inicio</a><a href="./procesos.html">Nuestros procesos</a><a href="./productos.html">Productos</a><a href="./contacto.html" aria-current="page">Contacto</a>
+      </div>
+      <div class="col-6 col-md-4">
+        <h2 class="footer-title">Contacto</h2>
+        <a href="mailto:hola@cafeandino.pe">hola@cafeandino.pe</a>
+        <a href="tel:+51999999999">+51 999 999 999</a>
+        <p class="footer-text mt-2">Atención: lunes a viernes, 9:00 a. m. – 6:00 p. m.</p>
+      </div>
+    </div>
+    <div class="footer-bottom mt-4 pt-3">© 2026 Café Andino · Proyecto académico de Diseño Web.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>

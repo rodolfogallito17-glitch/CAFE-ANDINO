@@ -1,0 +1,7 @@
+CAFE ANDINO - PA FINAL (para el repositorio GitHub actual)
+
+IMPORTANTE: Este paquete esta preparado para la estructura que tiene tu repositorio: todos los archivos en la carpeta principal (raiz), sin carpetas img, css ni js.
+
+Sube y reemplaza en la raiz del repositorio estos archivos: index.html, procesos.html, productos.html, contacto.html, estilos.css, main.js y las imagenes JPG.
+
+No crees carpetas nuevas. Las paginas ya usan rutas como ./cafetal.jpg, ./estilos.css y ./main.js.
